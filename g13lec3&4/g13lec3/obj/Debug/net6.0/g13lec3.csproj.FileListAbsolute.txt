@@ -1,0 +1,88 @@
+D:\TaskManager\g13lec3\g13lec3\bin\Debug\net6.0\appsettings.Development.json
+D:\TaskManager\g13lec3\g13lec3\bin\Debug\net6.0\appsettings.json
+D:\TaskManager\g13lec3\g13lec3\bin\Debug\net6.0\g13lec3.staticwebassets.runtime.json
+D:\TaskManager\g13lec3\g13lec3\bin\Debug\net6.0\g13lec3.exe
+D:\TaskManager\g13lec3\g13lec3\bin\Debug\net6.0\g13lec3.deps.json
+D:\TaskManager\g13lec3\g13lec3\bin\Debug\net6.0\g13lec3.runtimeconfig.json
+D:\TaskManager\g13lec3\g13lec3\bin\Debug\net6.0\g13lec3.dll
+D:\TaskManager\g13lec3\g13lec3\bin\Debug\net6.0\ref\g13lec3.dll
+D:\TaskManager\g13lec3\g13lec3\bin\Debug\net6.0\g13lec3.pdb
+D:\TaskManager\g13lec3\g13lec3\obj\Debug\net6.0\g13lec3.csproj.AssemblyReference.cache
+D:\TaskManager\g13lec3\g13lec3\obj\Debug\net6.0\g13lec3.GeneratedMSBuildEditorConfig.editorconfig
+D:\TaskManager\g13lec3\g13lec3\obj\Debug\net6.0\g13lec3.AssemblyInfoInputs.cache
+D:\TaskManager\g13lec3\g13lec3\obj\Debug\net6.0\g13lec3.AssemblyInfo.cs
+D:\TaskManager\g13lec3\g13lec3\obj\Debug\net6.0\g13lec3.csproj.CoreCompileInputs.cache
+D:\TaskManager\g13lec3\g13lec3\obj\Debug\net6.0\g13lec3.MvcApplicationPartsAssemblyInfo.cache
+D:\TaskManager\g13lec3\g13lec3\obj\Debug\net6.0\g13lec3.RazorAssemblyInfo.cache
+D:\TaskManager\g13lec3\g13lec3\obj\Debug\net6.0\g13lec3.RazorAssemblyInfo.cs
+D:\TaskManager\g13lec3\g13lec3\obj\Debug\net6.0\staticwebassets.build.json
+D:\TaskManager\g13lec3\g13lec3\obj\Debug\net6.0\staticwebassets.development.json
+D:\TaskManager\g13lec3\g13lec3\obj\Debug\net6.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\TaskManager\g13lec3\g13lec3\obj\Debug\net6.0\scopedcss\bundle\g13lec3.styles.css
+D:\TaskManager\g13lec3\g13lec3\obj\Debug\net6.0\scopedcss\projectbundle\g13lec3.bundle.scp.css
+D:\TaskManager\g13lec3\g13lec3\obj\Debug\net6.0\g13lec3.dll
+D:\TaskManager\g13lec3\g13lec3\obj\Debug\net6.0\ref\g13lec3.dll
+D:\TaskManager\g13lec3\g13lec3\obj\Debug\net6.0\g13lec3.pdb
+D:\TaskManager\g13lec3\g13lec3\obj\Debug\net6.0\g13lec3.genruntimeconfig.cache
+E:\MVC Training\G13\g13lec3\g13lec3\bin\Debug\net6.0\appsettings.Development.json
+E:\MVC Training\G13\g13lec3\g13lec3\bin\Debug\net6.0\appsettings.json
+E:\MVC Training\G13\g13lec3\g13lec3\bin\Debug\net6.0\g13lec3.staticwebassets.runtime.json
+E:\MVC Training\G13\g13lec3\g13lec3\bin\Debug\net6.0\g13lec3.exe
+E:\MVC Training\G13\g13lec3\g13lec3\bin\Debug\net6.0\g13lec3.deps.json
+E:\MVC Training\G13\g13lec3\g13lec3\bin\Debug\net6.0\g13lec3.runtimeconfig.json
+E:\MVC Training\G13\g13lec3\g13lec3\bin\Debug\net6.0\g13lec3.dll
+E:\MVC Training\G13\g13lec3\g13lec3\bin\Debug\net6.0\ref\g13lec3.dll
+E:\MVC Training\G13\g13lec3\g13lec3\bin\Debug\net6.0\g13lec3.pdb
+E:\MVC Training\G13\g13lec3\g13lec3\bin\Debug\net6.0\Humanizer.dll
+E:\MVC Training\G13\g13lec3\g13lec3\bin\Debug\net6.0\Microsoft.Data.SqlClient.dll
+E:\MVC Training\G13\g13lec3\g13lec3\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.dll
+E:\MVC Training\G13\g13lec3\g13lec3\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\MVC Training\G13\g13lec3\g13lec3\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Design.dll
+E:\MVC Training\G13\g13lec3\g13lec3\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Relational.dll
+E:\MVC Training\G13\g13lec3\g13lec3\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+E:\MVC Training\G13\g13lec3\g13lec3\bin\Debug\net6.0\Microsoft.Extensions.Caching.Memory.dll
+E:\MVC Training\G13\g13lec3\g13lec3\bin\Debug\net6.0\Microsoft.Extensions.DependencyInjection.dll
+E:\MVC Training\G13\g13lec3\g13lec3\bin\Debug\net6.0\Microsoft.Identity.Client.dll
+E:\MVC Training\G13\g13lec3\g13lec3\bin\Debug\net6.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\MVC Training\G13\g13lec3\g13lec3\bin\Debug\net6.0\Microsoft.IdentityModel.Logging.dll
+E:\MVC Training\G13\g13lec3\g13lec3\bin\Debug\net6.0\Microsoft.IdentityModel.Protocols.dll
+E:\MVC Training\G13\g13lec3\g13lec3\bin\Debug\net6.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\MVC Training\G13\g13lec3\g13lec3\bin\Debug\net6.0\Microsoft.IdentityModel.Tokens.dll
+E:\MVC Training\G13\g13lec3\g13lec3\bin\Debug\net6.0\Microsoft.Win32.SystemEvents.dll
+E:\MVC Training\G13\g13lec3\g13lec3\bin\Debug\net6.0\System.Configuration.ConfigurationManager.dll
+E:\MVC Training\G13\g13lec3\g13lec3\bin\Debug\net6.0\System.Drawing.Common.dll
+E:\MVC Training\G13\g13lec3\g13lec3\bin\Debug\net6.0\System.IdentityModel.Tokens.Jwt.dll
+E:\MVC Training\G13\g13lec3\g13lec3\bin\Debug\net6.0\System.Runtime.Caching.dll
+E:\MVC Training\G13\g13lec3\g13lec3\bin\Debug\net6.0\System.Security.Cryptography.ProtectedData.dll
+E:\MVC Training\G13\g13lec3\g13lec3\bin\Debug\net6.0\System.Security.Permissions.dll
+E:\MVC Training\G13\g13lec3\g13lec3\bin\Debug\net6.0\System.Windows.Extensions.dll
+E:\MVC Training\G13\g13lec3\g13lec3\bin\Debug\net6.0\runtimes\unix\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+E:\MVC Training\G13\g13lec3\g13lec3\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+E:\MVC Training\G13\g13lec3\g13lec3\bin\Debug\net6.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+E:\MVC Training\G13\g13lec3\g13lec3\bin\Debug\net6.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\MVC Training\G13\g13lec3\g13lec3\bin\Debug\net6.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\MVC Training\G13\g13lec3\g13lec3\bin\Debug\net6.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+E:\MVC Training\G13\g13lec3\g13lec3\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.0\Microsoft.Win32.SystemEvents.dll
+E:\MVC Training\G13\g13lec3\g13lec3\bin\Debug\net6.0\runtimes\unix\lib\netcoreapp3.0\System.Drawing.Common.dll
+E:\MVC Training\G13\g13lec3\g13lec3\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.0\System.Drawing.Common.dll
+E:\MVC Training\G13\g13lec3\g13lec3\bin\Debug\net6.0\runtimes\win\lib\netstandard2.0\System.Runtime.Caching.dll
+E:\MVC Training\G13\g13lec3\g13lec3\bin\Debug\net6.0\runtimes\win\lib\netstandard2.0\System.Security.Cryptography.ProtectedData.dll
+E:\MVC Training\G13\g13lec3\g13lec3\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.0\System.Windows.Extensions.dll
+E:\MVC Training\G13\g13lec3\g13lec3\obj\Debug\net6.0\g13lec3.csproj.AssemblyReference.cache
+E:\MVC Training\G13\g13lec3\g13lec3\obj\Debug\net6.0\g13lec3.GeneratedMSBuildEditorConfig.editorconfig
+E:\MVC Training\G13\g13lec3\g13lec3\obj\Debug\net6.0\g13lec3.AssemblyInfoInputs.cache
+E:\MVC Training\G13\g13lec3\g13lec3\obj\Debug\net6.0\g13lec3.AssemblyInfo.cs
+E:\MVC Training\G13\g13lec3\g13lec3\obj\Debug\net6.0\g13lec3.csproj.CoreCompileInputs.cache
+E:\MVC Training\G13\g13lec3\g13lec3\obj\Debug\net6.0\g13lec3.MvcApplicationPartsAssemblyInfo.cache
+E:\MVC Training\G13\g13lec3\g13lec3\obj\Debug\net6.0\g13lec3.RazorAssemblyInfo.cache
+E:\MVC Training\G13\g13lec3\g13lec3\obj\Debug\net6.0\g13lec3.RazorAssemblyInfo.cs
+E:\MVC Training\G13\g13lec3\g13lec3\obj\Debug\net6.0\staticwebassets.build.json
+E:\MVC Training\G13\g13lec3\g13lec3\obj\Debug\net6.0\staticwebassets.development.json
+E:\MVC Training\G13\g13lec3\g13lec3\obj\Debug\net6.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+E:\MVC Training\G13\g13lec3\g13lec3\obj\Debug\net6.0\scopedcss\bundle\g13lec3.styles.css
+E:\MVC Training\G13\g13lec3\g13lec3\obj\Debug\net6.0\scopedcss\projectbundle\g13lec3.bundle.scp.css
+E:\MVC Training\G13\g13lec3\g13lec3\obj\Debug\net6.0\g13lec3.csproj.CopyComplete
+E:\MVC Training\G13\g13lec3\g13lec3\obj\Debug\net6.0\g13lec3.dll
+E:\MVC Training\G13\g13lec3\g13lec3\obj\Debug\net6.0\ref\g13lec3.dll
+E:\MVC Training\G13\g13lec3\g13lec3\obj\Debug\net6.0\g13lec3.pdb
+E:\MVC Training\G13\g13lec3\g13lec3\obj\Debug\net6.0\g13lec3.genruntimeconfig.cache

@@ -1,0 +1,21 @@
+﻿@model List<Student>
+<h3>This name from url: @ViewData["name"]</h3>
+<h2>Student Index</h2>
+@{int x =6 ;}
+<h3>@Model.First().Name</h3>
+<h2>@x</h2>
+@*@if (Model is not null)
+{*@
+    @foreach (var item in Model)
+{
+    <h4>Id : @item.Id</h4>
+<h4>Name : @item.Name</h4>
+<h4>Age : @item.Age</h4>
+<h4>----------------------------------</h4>
+    }
+@*}
+else
+{
+    <h4>In Else</h4>
+
+}*@

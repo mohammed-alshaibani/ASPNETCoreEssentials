@@ -1,0 +1,19 @@
+﻿@model Student
+<h2>Craete Student</h2>
+
+<form method="post" asp-action="Create">
+    <label asp-for="Id"></label>
+   <br /> <span class="alert-danger" asp-validation-for="Id"></span>
+    <input asp-for="Id" />
+    <br />
+    <label asp-for="Name"></label>
+    <br /> <span class="alert-danger" asp-validation-for="Name"></span>
+    <input asp-for="Name" />
+    <br />
+    <label asp-for="Age"></label>
+    <br /> <span class="alert-danger" asp-validation-for="Age"></span>
+    <input asp-for="Age" />
+    <br />
+    <button type="submit"> Add Student</button>
+
+</form>
